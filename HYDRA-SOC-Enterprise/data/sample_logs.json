@@ -1,0 +1,9 @@
+
+[
+    {"event":"failed_login"},
+    {"event":"failed_login"},
+    {"event":"failed_login"},
+    {"event":"failed_login"},
+    {"event":"failed_login"},
+    {"event":"privilege_escalation"}
+]
